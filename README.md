@@ -92,23 +92,31 @@ APEX // MIDNIGHT runs directly in your browser.
 
 No installation, game engine or build process is required.
 
-### Requirements
-#minimum
-• OS Any
-• Processor: Sure
-• Memory: 1 MB RAM
-• Graphics: Well its just text combined 
-• Storage: optional
-• Sound Card: Any
+## 💻 SYSTEM REQUIREMENTS
 
-#recommended
-OS:Windows 90000000
-Processor:Very fast processor that can play lines fast
-Memory:999 GB RAM
-Graphics:Special Graphics Card That Makes game Look Like 3D For No Reason
-Storage:just 1200 PB available space
-Sound Card:Sound Card That has an exhaust
+*Tested on the most powerful hardware known to mankind.*
 
+### Minimum Requirements
+
+| Component | Requirement |
+|---|---|
+| OS | Any |
+| Processor | Sure. |
+| Memory | 1 MB RAM |
+| Graphics | Well, it's just text combined. |
+| Storage | Optional |
+| Sound Card | Any |
+
+### Recommended Requirements
+
+| Component | Requirement |
+|---|---|
+| OS | Windows 90000000 |
+| Processor | Very fast processor that can play lines fast. |
+| Memory | 999 GB RAM |
+| Graphics | Special graphics card that makes the game look 3D for no reason. |
+| Storage | Just 1200 PB available space. |
+| Sound Card | A sound card that has an exhaust. |
 
 **Recommended:** Latest Google Chrome, Microsoft Edge or Firefox.
 
