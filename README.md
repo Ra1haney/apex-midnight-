@@ -93,7 +93,7 @@ APEX // MIDNIGHT runs directly in your browser.
 No installation, game engine or build process is required.
 
 ### Requirements
-
+#minimum
 • OS Any
 • Processor: Sure
 • Memory: 1 MB RAM
@@ -101,7 +101,7 @@ No installation, game engine or build process is required.
 • Storage: optional
 • Sound Card: Any
 
-recommended
+#recommended
 OS:Windows 90000000
 Processor:Very fast processor that can play lines fast
 Memory:999 GB RAM
