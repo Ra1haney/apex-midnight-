@@ -9,7 +9,7 @@ Built with **HTML, CSS, JavaScript and WebGL** — no game engine required.
 <p align="center">
   <img src="https://img.shields.io/badge/ENGINE-CUSTOM%20WEBGL-00c9d8?style=for-the-badge" />
   <img src="https://img.shields.io/badge/PLATFORM-WEB%20BROWSER-25344a?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/VERSION-3.0-65e9f5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VERSION-1.0-65e9f5?style=for-the-badge" />
 </p>
 
 ---
